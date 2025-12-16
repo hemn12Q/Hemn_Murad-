@@ -1,12 +1,5 @@
-import java.util.Scanner;
-
-class Hemn {
+public class GitAssignment {
     public static void main(String[] args) {
-        Scanner input = new Scanner(System.in);
-
-        System.out.println("helloo ");
-
-        System.out.println("enter your name");
-
+        System.out.println("Hello Git and GitHub");
     }
 }
